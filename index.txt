@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Premium</title>
+  <style>
+    /* ===== Reset básico ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #fff;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ===== Encabezado (Hero) ===== */
+    header {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+      background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center/cover;
+      position: relative;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+    }
+    header h1, header p {
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      animation: fadeInDown 1s ease-in-out;
+    }
+    header p {
+      font-size: 1.3rem;
+      opacity: 0.9;
+      animation: fadeInUp 1.5s ease-in-out;
+    }
+    .btn {
+      margin-top: 20px;
+      display: inline-block;
+      background: #ff9800;
+      color: #fff;
+      padding: 12px 24px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: transform 0.3s, background 0.3s;
+      position: relative;
+      z-index: 1;
+    }
+    .btn:hover {
+      background: #e68900;
+      transform: scale(1.1);
+    }
+
+    /* ===== Animaciones ===== */
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ===== Menú ===== */
+    nav {
+      display: flex;
+      justify-content: center;
+      background: rgba(0,0,0,0.85);
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ff9800;
+    }
+
+    /* ===== Contenido principal ===== */
+    main {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: rgba(255,255,255,0.1);
+      padding: 30px;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+    .card h2 {
+      margin-bottom: 15px;
+      color: #ff9800;
+    }
+    .card p {
+      font-size: 1rem;
+      margin-bottom: 20px;
+    }
+
+    /* ===== Pie de página ===== */
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 50px;
+    }
+    footer p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <header>
+    <h1>Bienvenido a Mi Página Premium</h1>
+    <p>Diseño moderno, animado y elegante con HTML y CSS</p>
+    <a href="#servicios" class="btn">Descubrir más</a>
+  </header>
+
+  <!-- Menú -->
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#sobre">Sobre mí</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- Contenido -->
+  <main>
+    <div class="card" id="sobre">
+      <h2>Sobre mí</h2>
+      <p>Soy desarrollador web apasionado por crear experiencias digitales atractivas y funcionales.</p>
+    </div>
+
+    <div class="card" id="servicios">
+      <h2>Servicios</h2>
+      <p>Ofrezco diseño web responsivo, moderno y optimizado para todo tipo de dispositivos.</p>
+      <a href="#" class="btn">Ver servicios</a>
+    </div>
+
+    <div class="card" id="contacto">
+      <h2>Contacto</h2>
+      <p>Puedes escribirme para consultas, proyectos o colaboraciones.</p>
+      <a href="#" class="btn">Enviar mensaje</a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Mi Página Premium</p>
+    <p>Hecho con ❤ y HTML + CSS</p>
+  </footer>
+
+</body>
+</html>
